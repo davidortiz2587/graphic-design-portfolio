@@ -8,37 +8,70 @@ export default function SportsTalk() {
         <div className="title-underline"></div>
       </div>
 
-      <div className="intro-card">
-        <h2 className="intro-heading">"I want to talk about sports."</h2>
-        <div className="intro-text">
-          <p>
-            Sports Talk AI is an interactive web application that allows users to select a sport and learn more about current happenings through an AI-powered interface.
-            Currently, users can pick from American Football, Basketball, and Hockey. The app works by fetching the selection and asking Google Gemini AI to provide relevant 
-            information about recent news, scores, and updates in the chosen sport. The user will then be presented with a concise summary of the latest developments, 
-            making it easy to learn topics in sports that they can talk about with friends.
-          </p>
-          <p>
-            This website was a "vibe coded" project that I built using the Google AI Studio. I focused on prompt engineering through the Google Provided interface and used 
-            Google Gemini API to fetch and summarize the information. I was able to style everything the way I wanted using React and CSS after being provided with the base code from the AI Studio.
-            Scroll down to see a demo video of the app in action and click here to access it yourself!
-          </p>
+      <div className="demo-video">
+        <video 
+          autoPlay 
+          loop 
+          muted 
+          playsInline
+          className="whiteboard-demo"
+          controls
+          onError={(e) => console.error('Video error:', e)}>
+            
+          <source src={`${process.env.PUBLIC_URL}/sports_demo.mov`} type="video/quicktime"/>
+          <source src={`${process.env.PUBLIC_URL}/sports_demo.mov`} type="video/mp4"/>
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div className="sports-overview">
+        <p>
+          Sports Talk AI is an interactive web app that lets users pick a sport and catch up on what's
+          happening through an AI-powered interface. Right now it covers American Football, Basketball,
+          and Hockey &mdash; making it easy to walk into a conversation with friends actually knowing what's going on.
+          Click <a href="#" className="inline-link">here</a> to try it out yourself!
+        </p>
+      </div>
+
+      <div className="tech-blocks">
+        <div className="tech-block">
+          <div className="tech-image-wrapper tech-image-dark">
+            <img 
+              src={`${process.env.PUBLIC_URL}/gemini_logo.png`} 
+              alt="Google Gemini logo" 
+              className="tech-image"
+            />
+          </div>
+          <div className="tech-text">
+            <h3 className="tech-heading">Powered by Gemini</h3>
+            <p>
+              The brains of the app run on the Google Gemini API. When a user picks a sport, the selection
+              is fed into a carefully prompt-engineered request that asks Gemini to surface recent news,
+              scores, and storylines, then return them as a tight, readable summary. I built and iterated
+              on the prompts inside Google AI Studio before wiring everything into the live app.
+            </p>
+          </div>
+        </div>
+
+        <div className="tech-block tech-block-reverse">
+          <div className="tech-image-wrapper tech-image-dark">
+            <img 
+              src={`${process.env.PUBLIC_URL}/react_logo.png`} 
+              alt="React logo" 
+              className="tech-image"
+            />
+          </div>
+          <div className="tech-text">
+            <h3 className="tech-heading">Built in React</h3>
+            <p>
+              This was a "vibe coded" project. AI Studio gave me the base scaffolding, and I took it
+              from there. I rebuilt the UI in React and styled it from scratch with custom CSS to match
+              the look and feel I wanted, turning a generic starter into something that actually feels
+              like mine.
+            </p>
+          </div>
         </div>
       </div>
-        <div className="demo-video">
-          <video 
-            autoPlay 
-            loop 
-            muted 
-            playsInline
-            className="whiteboard-demo"
-            controls
-            onError={(e) => console.error('Video error:', e)}>
-              
-            <source src={`${process.env.PUBLIC_URL}/sports_demo.mov`} type="video/quicktime"/>
-            <source src={`${process.env.PUBLIC_URL}/sports_demo.mov`} type="video/mp4"/>
-            Your browser does not support the video tag.
-          </video>
-        </div>
     </div>
   );
 }

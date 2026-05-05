@@ -8,8 +8,6 @@ export default function BillSplitter() {
         <div className="title-underline"></div>
       </div>
 
-      <div className="intro-card">
-        <h2 className="intro-heading">Bill Splitter</h2>
         <div className="intro-text">
           <p>
             A simple web application that helps users split bills among a group. 
@@ -17,12 +15,7 @@ export default function BillSplitter() {
             If a person paid for two items, their name can be added twice and the prices will be added up at the end. 
             And if two or more people split an item, their names can be entered seperated by a comma and the program will split the price accordingly. 
           </p>
-          <p>
-            This project was built using HTML, CSS, and JavaScript to provide a user-friendly interface for splitting bills. 
-            Scroll down to see a video demo and access the website here
-          </p>
         </div>
-      </div>
         <div className="demo-video">
           <video 
             autoPlay 

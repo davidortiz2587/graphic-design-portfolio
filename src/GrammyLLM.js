@@ -9,8 +9,6 @@ export default function GrammyLLM() {
         <div className="title-underline"></div>
       </div>
 
-      <div className="intro-card">
-        <h2 className="intro-heading">Grammy LLM</h2>
         <div className="intro-text">
           <p>
             This project is a custom LLM that I created using the Google Generative AI API. I first scraped the Grammy Song Winners Wikipedia page to get a list of all the winners and their respective years.
@@ -21,7 +19,6 @@ export default function GrammyLLM() {
             Below, you can see a (now stylized) text file that the LLM printed out when I trained it based on custom prompts and CSV files of all of the data that I extracted and pulled from the various APIs.
             Check out the <a href="https://github.com/davidortiz2587/grammy-llm" target="_blank" rel="noopener noreferrer">GitHub repository</a> to see how I built this project from scratch!
           </p>
-        </div>
       </div>
       <div className="grammy-llm-prediction">
         <h2 className="prediction-title">Grammy Song of the Year 2026 - Prediction</h2>
